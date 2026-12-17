@@ -101,6 +101,9 @@ ${releases}
 ## Zunia
 
 - [Website](${LINKS.website}): Zunia, its downloads and support
+- [Chrome Web Store](${LINKS.chromeWebStore}): Official Chrome install, extension id ngokakoekdogobjmokipglbcclelgajk
+- [Firefox Add-ons](${LINKS.firefoxAddons}): Official Firefox install, add-on id wallet@zunialab.com, Firefox 140 and later
+- [Mac App Store](${LINKS.macAppStore}): Official Safari on Mac install, macOS 13 and later
 - [App Store](${LINKS.appStore}): Official iPhone install, Zunia Wallet by Zedeal Group Hub Ltd
 - [Google Play](${LINKS.playStore}): Official Android install, package com.zunialab.wallet
 - [Website llms.txt](${ZUNIA_LINKS.websiteLlms}): Facts about Zunia as a whole
