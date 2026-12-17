@@ -30,6 +30,9 @@ export const LINKS = {
   brand: "https://zunialab.com/brand",
   platforms: "https://zunialab.com/#platforms",
   extensionSource: "https://github.com/Zunia-Lab/zunia-extension",
+  chromeWebStore: "https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk",
+  firefoxAddons: "https://addons.mozilla.org/firefox/addon/zunia-wallet/",
+  macAppStore: "https://apps.apple.com/app/zunia/id6816604128?mt=12",
   mobileSource: "https://github.com/Zunia-Lab/zunia-mobile",
   playStore: "https://play.google.com/store/apps/details?id=com.zunialab.wallet",
   appStore: "https://apps.apple.com/app/zunia-wallet/id6824444063",
@@ -49,10 +52,10 @@ export const FOOTER = [
   {
     title: "Extension",
     links: [
-      { label: "Chrome", href: LINKS.platforms },
+      { label: "Chrome", href: LINKS.chromeWebStore },
+      { label: "Firefox", href: LINKS.firefoxAddons },
+      { label: "Safari", href: LINKS.macAppStore },
       { label: "Edge", href: LINKS.platforms },
-      { label: "Firefox", href: LINKS.platforms },
-      { label: "Safari", href: LINKS.platforms },
       { label: "Source", href: LINKS.extensionSource },
     ],
   },
